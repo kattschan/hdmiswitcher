@@ -41,3 +41,9 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# i hate you macos
+.DS_Store
+**/.DS_Store
+# and you too webstorm
+.idea
